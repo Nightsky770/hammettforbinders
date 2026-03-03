@@ -1,0 +1,121 @@
+\documentclass[
+%a5paper,
+paper=5.5in:8.5in,
+]{scrbook} % Document font size and paper size
+
+\title{The Maltese Falcon}
+
+\usepackage[namedChapters]{bindery}
+\usepackage{dropcaps}
+\usepackage{illustrations}
+\usepackage{epistolary}
+\NewHook{cmd/@startsection/before} %workaround for a MiKTeX issue (https://github.com/MiKTeX/miktex-packaging/issues/492) 
+
+\setdefaultlanguage[variant=us]{english}
+
+\setdropcaps{Fluox__.ttf}
+
+\renewfontfamily\chapterfont{SpecialElite.ttf}
+
+\BeforeTOCHead[toc]{%
+  \KOMAoptions{parskip=false}% no parskip in ToC
+%  \RedeclareSectionCommand[afterskip=1sp minus 1sp]{chapter}% no skip after ToC title
+\DeclareTOCStyleEntry[beforeskip=0.2cm,linefill=\TOCLineLeaderFill]{chapter}{chapter}
+}
+\hyphenation{}
+
+
+\begin{document}
+
+
+
+
+\frontmatter
+\includepdf[width=\basicwidth]{titlepage.jpg}
+%\KOMAoptions{headings=openleft}
+\pagestyle{plain}
+\tableofcontents
+\clearpage
+
+
+%
+%Dedication
+%
+\pagestyle{empty}
+\vspace*{36 pt}
+\begin{center}\Large\scshape
+\textsc{To~~\textit{Jose}}
+\end{center}
+
+\clearpage
+
+
+
+\mainmatter
+\pagestyle{headings}
+\renewcommand*{\chapterpagestyle}{plain}
+%\DeclareEmphSequence{\itshape,\upshape}
+\KOMAoptions{headings=openright}
+\include{chapters/01.tex}
+\include{chapters/02.tex}
+\include{chapters/03.tex}
+\include{chapters/04.tex}
+\include{chapters/05.tex}
+\include{chapters/06.tex}
+\include{chapters/07.tex}
+\include{chapters/08.tex}
+\include{chapters/09.tex}
+\include{chapters/10.tex}
+\include{chapters/11.tex}
+\include{chapters/12.tex}
+\include{chapters/13.tex}
+\include{chapters/14.tex}
+\include{chapters/15.tex}
+\include{chapters/16.tex}
+\include{chapters/17.tex}
+\include{chapters/18.tex}
+\include{chapters/19.tex}
+\include{chapters/20.tex}
+
+\clearpage
+\KOMAoptions{headings=openleft}
+\chapter*{Colophon}
+
+
+\centering
+\begin{minipage}{\textwidth}
+\textit{The Maltese Falcon} was originally serialized in \textit{Black Mask} magazine in 1929. Samuel Dashiell Hammett (1894--1961) then revised it, and published it with Alfred A. Knopf as a standalone work in 1930 under his pen name <Dashiell Hammett>.
+\end{minipage}
+\vfill
+gutenberg.org/ebooks/77600
+\vfill
+\divider
+\vfill
+\begin{minipage}{\textwidth}
+Text is set in <EB Garamond,> Georg Mayr-Duffner's free and open source implementation of Claude Garamond’s famous humanist typefaces from the mid-16th century.  Chapter dropcaps are set in <Fluoxetine>, by Apostrophic Labs. Title page and chapter heads are set in <Special Elite,> by Brian J. Bonislawsky, based on the Smith Corona Special Elite Type Number NR6 and Remington Noiseless typewriters.
+\end{minipage}
+\vfill
+ github.com/georgd/EB-Garamond\\moorstation.org/typoasis/designers/lab/\\www.astigmatic.com
+ \vfill
+\divider
+\vfill
+\begin{minipage}{\textwidth}
+Title page image is cropped from a photograph by Jérôme Decq, entitled <Golden Gate Bridge against fog,> and is used, with gratitude and appreciation, under a CC-BY-2.0 license.
+\end{minipage}
+\vfill
+www.flickr.com/photos/lesphotosdejerome/514328567/\\
+creativecommons.org/licenses/by/2.0/deed.en
+\vfill
+\divider
+\vfill
+\begin{minipage}{\textwidth}
+This typeset is dedicated to the public domain under a Creative Commons CC0 1.0 Universal deed. 
+\end{minipage}
+\vfill
+creativecommons.org/publicdomain/zero/1.0/
+\vfill
+\divider
+\vfill
+Typeset in \LaTeX{}. Last revised \today.
+\thispagestyle{empty}
+\end{document}
