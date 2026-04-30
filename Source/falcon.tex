@@ -1,6 +1,6 @@
 \documentclass[
-%a5paper,
-paper=5.5in:8.5in,
+a5paper,
+%paper=5.5in:8.5in,
 ]{scrbook} % Document font size and paper size
 
 \title{The Maltese Falcon}
@@ -9,7 +9,7 @@ paper=5.5in:8.5in,
 \usepackage{dropcaps}
 \usepackage{illustrations}
 \usepackage{epistolary}
-\NewHook{cmd/@startsection/before} %workaround for a MiKTeX issue (https://github.com/MiKTeX/miktex-packaging/issues/492) 
+
 
 \setdefaultlanguage[variant=us]{english}
 
@@ -54,7 +54,6 @@ paper=5.5in:8.5in,
 \mainmatter
 \pagestyle{headings}
 \renewcommand*{\chapterpagestyle}{plain}
-%\DeclareEmphSequence{\itshape,\upshape}
 \KOMAoptions{headings=openright}
 \include{chapters/01.tex}
 \include{chapters/02.tex}
@@ -109,7 +108,7 @@ creativecommons.org/licenses/by/2.0/deed.en
 \divider
 \vfill
 \begin{minipage}{\textwidth}
-This typeset is dedicated to the public domain under a Creative Commons CC0 1.0 Universal deed. 
+With the exception of the title page photograph, this typeset is dedicated to the public domain under a Creative Commons CC0 1.0 Universal deed. 
 \end{minipage}
 \vfill
 creativecommons.org/publicdomain/zero/1.0/
